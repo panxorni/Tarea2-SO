@@ -30,13 +30,12 @@ private:
     int lectoras_activas = 0;
     bool escritora_activa = false;
 
-    // Estado para politicas Lectores y Escritores (Integrante 2)
-    int lectoras_esperando = 0;
+    // Estado para politicas Lectores y Escritores (FELIPAZO)
     int escritoras_esperando = 0;
     std::condition_variable cv_lectores;
     std::condition_variable cv_escritores;
 
-    // Estado para politica FIFO (Integrante 3)
+    // Estado para politica FIFO
     long proximo_turno_fifo = 0;
     long turno_actual_fifo = 0;
     long turno_activo_fifo[MAX_HEBRAS];
