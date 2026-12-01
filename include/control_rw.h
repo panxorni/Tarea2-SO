@@ -41,7 +41,7 @@ struct AnotacionTraza {
 // contadores de los distintos tipos de fallos o choques al intentar entrar en modo atomico.
 struct FallosAdmision {
     long recurso_ocupado = 0;
-    long esc_esperando = 0;
+    long escritoras_esperando = 0;
     long cas_fallido = 0;
 };
 
