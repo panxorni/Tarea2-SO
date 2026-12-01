@@ -30,8 +30,9 @@ private:
     int lectoras_activas = 0;
     bool escritora_activa = false;
 
-    // Estado para politicas Lectores y Escritores (FELIPAZO)
+    // Estado para politicas Lectores y Escritores
     int escritoras_esperando = 0;
+    int lectoras_esperando = 0;    
     std::condition_variable cv_lectores;
     std::condition_variable cv_escritores;
 
