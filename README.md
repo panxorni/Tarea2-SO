@@ -58,7 +58,7 @@ Ejemplos:
 Desde la raíz del proyecto:
 
 ```bash
-./scripts/bench.sh all
+bash scripts/bench.sh all.
 ```
 
 Genera en `resultados/` los archivos `e1_crudo.csv`, `e1_promedios.csv`, `e1_tabla.md`, `e2_crudo.csv`, `e2_promedios.csv`, `e2_tabla.md` y `tsan.log`.
